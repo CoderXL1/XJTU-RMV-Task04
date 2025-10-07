@@ -1,0 +1,25 @@
+[0.459s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub -- -j4 -l4
+[0.641s] [100%] Built target subscriber_node
+[0.660s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub -- -j4 -l4
+[0.677s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub
+[0.695s] -- Install configuration: ""
+[0.697s] -- Execute custom install script
+[0.700s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/lib/my_first_sub/subscriber_node
+[0.702s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/launch/sim.py
+[0.732s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/launch/test_launch.py
+[0.733s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/package_run_dependencies/my_first_sub
+[0.734s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/parent_prefix_path/my_first_sub
+[0.734s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.sh
+[0.734s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.dsv
+[0.736s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.sh
+[0.736s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.dsv
+[0.738s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.bash
+[0.739s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.sh
+[0.739s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.zsh
+[0.739s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.dsv
+[0.739s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.dsv
+[0.758s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/packages/my_first_sub
+[0.758s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig.cmake
+[0.759s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig-version.cmake
+[0.759s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.xml
+[0.762s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub

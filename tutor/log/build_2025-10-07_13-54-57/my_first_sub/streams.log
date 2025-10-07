@@ -1,0 +1,52 @@
+[0.438s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/my_first_sub -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub
+[0.457s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.691s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.708s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.769s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.774s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.784s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.806s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.824s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.881s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.884s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.031s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.124s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.288s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.290s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.291s] -- Configured cppcheck include dirs: 
+[1.291s] -- Configured cppcheck exclude dirs and/or files: 
+[1.292s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.292s] -- Configured cpplint exclude dirs and/or files: 
+[1.294s] -- Added test 'lint_cmake' to check CMake code style
+[1.296s] -- Added test 'uncrustify' to check C / C++ code style
+[1.296s] -- Configured uncrustify additional arguments: 
+[1.298s] -- Added test 'xmllint' to check XML markup files
+[1.301s] -- Configuring done
+[1.317s] -- Generating done
+[1.327s] -- Build files have been written to: /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub
+[1.345s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub' returned '0': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/my_first_sub -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub
+[1.346s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub -- -j4 -l4
+[1.440s] [ 50%] [32mBuilding CXX object CMakeFiles/subscriber_node.dir/src/subscriber_node.cpp.o[0m
+[16.261s] [100%] [32m[1mLinking CXX executable subscriber_node[0m
+[16.931s] [100%] Built target subscriber_node
+[16.956s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub' returned '0': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub -- -j4 -l4
+[16.975s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub
+[16.990s] -- Install configuration: ""
+[16.991s] -- Execute custom install script
+[16.992s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/include/subscriber_node
+[17.006s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/package_run_dependencies/my_first_sub
+[17.021s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/parent_prefix_path/my_first_sub
+[17.041s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.sh
+[17.051s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.dsv
+[17.065s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.sh
+[17.079s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.dsv
+[17.094s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.bash
+[17.107s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.sh
+[17.124s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.zsh
+[17.138s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.dsv
+[17.152s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.dsv
+[17.167s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/packages/my_first_sub
+[17.184s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig.cmake
+[17.202s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig-version.cmake
+[17.219s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.xml
+[17.240s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub' returned '0': CMAKE_PREFIX_PATH=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub

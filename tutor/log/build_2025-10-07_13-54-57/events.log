@@ -1,0 +1,251 @@
+[0.000000] (-) TimerEvent: {}
+[0.000438] (my_first_package) JobQueued: {'identifier': 'my_first_package', 'dependencies': OrderedDict()}
+[0.000522] (my_first_sub) JobQueued: {'identifier': 'my_first_sub', 'dependencies': OrderedDict()}
+[0.000557] (my_first_package) JobStarted: {'identifier': 'my_first_package'}
+[0.014130] (my_first_sub) JobStarted: {'identifier': 'my_first_sub'}
+[0.098599] (-) TimerEvent: {}
+[0.199042] (-) TimerEvent: {}
+[0.299554] (-) TimerEvent: {}
+[0.400473] (-) TimerEvent: {}
+[0.443508] (my_first_sub) JobProgress: {'identifier': 'my_first_sub', 'progress': 'cmake'}
+[0.448416] (my_first_sub) Command: {'cmd': ['/usr/bin/cmake', '/home/leoxia/Code/XJTU-RMV-Task04/src/my_first_sub', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04/src'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1563'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1703'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '25949'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21259'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/1677,unix/leosmacpro-linux:/tmp/.ICE-unix/1677'), ('INVOCATION_ID', 'b7474978d85243958e61b4179c0eb381'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HIDBE3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package:/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[0.470899] (my_first_sub) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500754] (-) TimerEvent: {}
+[0.601316] (-) TimerEvent: {}
+[0.705035] (-) TimerEvent: {}
+[0.705394] (my_first_sub) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.721979] (my_first_sub) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.783452] (my_first_sub) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.787921] (my_first_sub) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.797868] (my_first_sub) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.805255] (-) TimerEvent: {}
+[0.819784] (my_first_sub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.837700] (my_first_sub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.895106] (my_first_sub) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.898058] (my_first_sub) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.905487] (-) TimerEvent: {}
+[0.972513] (my_first_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package/build', '--no-deps', 'symlink_data'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LANGUAGE': 'en_US:en', 'LC_TIME': 'zh_CN.UTF-8', 'USER': 'leoxia', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/leoxia', 'OLDPWD': '/home/leoxia/Code/XJTU-RMV-Task04/src', 'CHROME_DESKTOP': 'code.desktop', 'LESS': '-R', 'DESKTOP_SESSION': 'ubuntu', 'TERM_PROGRAM_VERSION': '1.104.2', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ZSH': '/home/leoxia/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'GTK_MODULES': 'gail:atk-bridge', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'zh_CN.UTF-8', 'MANAGERPID': '1563', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '1703', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '25949', 'COLORTERM': 'truecolor', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'COLCON_PREFIX_PATH': '/home/leoxia/Code/XJTU-RMV-Task04/install', 'LOGNAME': 'leoxia', '_': '/usr/bin/colcon', 'JOURNAL_STREAM': '8:21259', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USER_ZDOTDIR': '/home/leoxia', 'USERNAME': 'leoxia', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'PAPERSIZE': 'a4', 'SESSION_MANAGER': 'local/leosmacpro-linux:@/tmp/.ICE-unix/1677,unix/leosmacpro-linux:/tmp/.ICE-unix/1677', 'INVOCATION_ID': 'b7474978d85243958e61b4179c0eb381', 'LC_ADDRESS': 'zh_CN.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'VSCODE_INJECTION': '1', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.HIDBE3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'TERM_PROGRAM': 'vscode', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-c2adbfd459.sock', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'AMENT_PREFIX_PATH': '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble', 'LC_NAME': 'zh_CN.UTF-8', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'ROS_MASTER_URI': 'http://localhost:11311', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'ZDOTDIR': '/home/leoxia', 'LC_NUMERIC': 'zh_CN.UTF-8', 'PYTHONPATH': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages:/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package:/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'ROS_HOSTNAME': 'localhost', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1'}, 'shell': False}
+[1.005762] (-) TimerEvent: {}
+[1.045345] (my_first_sub) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.105944] (-) TimerEvent: {}
+[1.136447] (my_first_sub) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.206128] (-) TimerEvent: {}
+[1.302118] (my_first_sub) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.303927] (my_first_sub) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.304662] (my_first_sub) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.304908] (my_first_sub) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.305965] (my_first_sub) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.306116] (my_first_sub) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.306217] (-) TimerEvent: {}
+[1.308271] (my_first_sub) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.310248] (my_first_sub) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.310427] (my_first_sub) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.311461] (my_first_sub) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.314998] (my_first_sub) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.330663] (my_first_sub) StdoutLine: {'line': b'-- Generating done\n'}
+[1.341184] (my_first_sub) StdoutLine: {'line': b'-- Build files have been written to: /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub\n'}
+[1.353967] (my_first_sub) CommandEnded: {'returncode': 0}
+[1.359554] (my_first_sub) JobProgress: {'identifier': 'my_first_sub', 'progress': 'build'}
+[1.359603] (my_first_sub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub', '--', '-j4', '-l4'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04/src'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1563'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1703'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '25949'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21259'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/1677,unix/leosmacpro-linux:/tmp/.ICE-unix/1677'), ('INVOCATION_ID', 'b7474978d85243958e61b4179c0eb381'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HIDBE3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package:/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[1.406478] (-) TimerEvent: {}
+[1.427191] (my_first_package) StdoutLine: {'line': b'running develop\n'}
+[1.453715] (my_first_sub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/subscriber_node.dir/src/subscriber_node.cpp.o\x1b[0m\n'}
+[1.506715] (-) TimerEvent: {}
+[1.609423] (-) TimerEvent: {}
+[1.697164] (my_first_package) StdoutLine: {'line': b'running egg_info\n'}
+[1.697392] (my_first_package) StdoutLine: {'line': b'writing my_first_package.egg-info/PKG-INFO\n'}
+[1.699060] (my_first_package) StdoutLine: {'line': b'writing dependency_links to my_first_package.egg-info/dependency_links.txt\n'}
+[1.699191] (my_first_package) StdoutLine: {'line': b'writing entry points to my_first_package.egg-info/entry_points.txt\n'}
+[1.699294] (my_first_package) StdoutLine: {'line': b'writing requirements to my_first_package.egg-info/requires.txt\n'}
+[1.699390] (my_first_package) StdoutLine: {'line': b'writing top-level names to my_first_package.egg-info/top_level.txt\n'}
+[1.700432] (my_first_package) StdoutLine: {'line': b"reading manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[1.701620] (my_first_package) StdoutLine: {'line': b"writing manifest file 'my_first_package.egg-info/SOURCES.txt'\n"}
+[1.704112] (my_first_package) StdoutLine: {'line': b'running build_ext\n'}
+[1.704300] (my_first_package) StdoutLine: {'line': b'Creating /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages/my-first-package.egg-link (link to .)\n'}
+[1.705681] (my_first_package) StdoutLine: {'line': b'Installing talker script to /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/my_first_package\n'}
+[1.706142] (my_first_package) StdoutLine: {'line': b'\n'}
+[1.706740] (my_first_package) StdoutLine: {'line': b'Installed /home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package\n'}
+[1.707084] (my_first_package) StdoutLine: {'line': b'running symlink_data\n'}
+[1.709605] (-) TimerEvent: {}
+[1.746559] (my_first_package) CommandEnded: {'returncode': 0}
+[1.777413] (my_first_package) JobEnded: {'identifier': 'my_first_package', 'rc': 0}
+[1.809992] (-) TimerEvent: {}
+[1.910445] (-) TimerEvent: {}
+[2.011484] (-) TimerEvent: {}
+[2.112003] (-) TimerEvent: {}
+[2.212475] (-) TimerEvent: {}
+[2.313973] (-) TimerEvent: {}
+[2.414379] (-) TimerEvent: {}
+[2.514795] (-) TimerEvent: {}
+[2.615270] (-) TimerEvent: {}
+[2.715808] (-) TimerEvent: {}
+[2.816320] (-) TimerEvent: {}
+[2.916797] (-) TimerEvent: {}
+[3.017292] (-) TimerEvent: {}
+[3.117852] (-) TimerEvent: {}
+[3.218360] (-) TimerEvent: {}
+[3.318897] (-) TimerEvent: {}
+[3.419472] (-) TimerEvent: {}
+[3.520055] (-) TimerEvent: {}
+[3.620733] (-) TimerEvent: {}
+[3.721257] (-) TimerEvent: {}
+[3.821830] (-) TimerEvent: {}
+[3.922360] (-) TimerEvent: {}
+[4.022877] (-) TimerEvent: {}
+[4.123827] (-) TimerEvent: {}
+[4.224738] (-) TimerEvent: {}
+[4.325591] (-) TimerEvent: {}
+[4.426565] (-) TimerEvent: {}
+[4.528333] (-) TimerEvent: {}
+[4.629174] (-) TimerEvent: {}
+[4.730854] (-) TimerEvent: {}
+[4.831344] (-) TimerEvent: {}
+[4.932175] (-) TimerEvent: {}
+[5.033155] (-) TimerEvent: {}
+[5.134157] (-) TimerEvent: {}
+[5.234712] (-) TimerEvent: {}
+[5.335270] (-) TimerEvent: {}
+[5.435866] (-) TimerEvent: {}
+[5.536635] (-) TimerEvent: {}
+[5.637339] (-) TimerEvent: {}
+[5.738251] (-) TimerEvent: {}
+[5.839179] (-) TimerEvent: {}
+[5.939842] (-) TimerEvent: {}
+[6.040562] (-) TimerEvent: {}
+[6.141397] (-) TimerEvent: {}
+[6.242109] (-) TimerEvent: {}
+[6.342990] (-) TimerEvent: {}
+[6.443496] (-) TimerEvent: {}
+[6.544373] (-) TimerEvent: {}
+[6.645076] (-) TimerEvent: {}
+[6.745559] (-) TimerEvent: {}
+[6.846746] (-) TimerEvent: {}
+[6.947729] (-) TimerEvent: {}
+[7.048410] (-) TimerEvent: {}
+[7.149107] (-) TimerEvent: {}
+[7.249828] (-) TimerEvent: {}
+[7.350514] (-) TimerEvent: {}
+[7.451220] (-) TimerEvent: {}
+[7.551896] (-) TimerEvent: {}
+[7.652618] (-) TimerEvent: {}
+[7.753476] (-) TimerEvent: {}
+[7.854152] (-) TimerEvent: {}
+[7.954773] (-) TimerEvent: {}
+[8.055252] (-) TimerEvent: {}
+[8.156274] (-) TimerEvent: {}
+[8.257034] (-) TimerEvent: {}
+[8.357790] (-) TimerEvent: {}
+[8.458228] (-) TimerEvent: {}
+[8.559189] (-) TimerEvent: {}
+[8.660052] (-) TimerEvent: {}
+[8.760520] (-) TimerEvent: {}
+[8.861079] (-) TimerEvent: {}
+[8.962920] (-) TimerEvent: {}
+[9.063400] (-) TimerEvent: {}
+[9.164228] (-) TimerEvent: {}
+[9.265123] (-) TimerEvent: {}
+[9.365947] (-) TimerEvent: {}
+[9.466767] (-) TimerEvent: {}
+[9.567503] (-) TimerEvent: {}
+[9.668545] (-) TimerEvent: {}
+[9.769323] (-) TimerEvent: {}
+[9.871871] (-) TimerEvent: {}
+[9.972780] (-) TimerEvent: {}
+[10.073527] (-) TimerEvent: {}
+[10.174342] (-) TimerEvent: {}
+[10.275172] (-) TimerEvent: {}
+[10.375892] (-) TimerEvent: {}
+[10.477018] (-) TimerEvent: {}
+[10.577572] (-) TimerEvent: {}
+[10.678432] (-) TimerEvent: {}
+[10.779268] (-) TimerEvent: {}
+[10.880064] (-) TimerEvent: {}
+[10.980733] (-) TimerEvent: {}
+[11.081194] (-) TimerEvent: {}
+[11.181948] (-) TimerEvent: {}
+[11.282759] (-) TimerEvent: {}
+[11.383324] (-) TimerEvent: {}
+[11.484149] (-) TimerEvent: {}
+[11.584808] (-) TimerEvent: {}
+[11.685615] (-) TimerEvent: {}
+[11.786894] (-) TimerEvent: {}
+[11.887640] (-) TimerEvent: {}
+[11.988875] (-) TimerEvent: {}
+[12.089364] (-) TimerEvent: {}
+[12.190141] (-) TimerEvent: {}
+[12.290805] (-) TimerEvent: {}
+[12.391517] (-) TimerEvent: {}
+[12.492313] (-) TimerEvent: {}
+[12.594100] (-) TimerEvent: {}
+[12.694606] (-) TimerEvent: {}
+[12.795155] (-) TimerEvent: {}
+[12.895779] (-) TimerEvent: {}
+[12.998222] (-) TimerEvent: {}
+[13.098891] (-) TimerEvent: {}
+[13.199616] (-) TimerEvent: {}
+[13.300754] (-) TimerEvent: {}
+[13.401726] (-) TimerEvent: {}
+[13.502614] (-) TimerEvent: {}
+[13.603681] (-) TimerEvent: {}
+[13.704772] (-) TimerEvent: {}
+[13.805394] (-) TimerEvent: {}
+[13.906026] (-) TimerEvent: {}
+[14.006771] (-) TimerEvent: {}
+[14.107508] (-) TimerEvent: {}
+[14.208214] (-) TimerEvent: {}
+[14.308890] (-) TimerEvent: {}
+[14.409541] (-) TimerEvent: {}
+[14.510034] (-) TimerEvent: {}
+[14.610740] (-) TimerEvent: {}
+[14.711377] (-) TimerEvent: {}
+[14.812015] (-) TimerEvent: {}
+[14.912775] (-) TimerEvent: {}
+[15.013431] (-) TimerEvent: {}
+[15.114158] (-) TimerEvent: {}
+[15.214885] (-) TimerEvent: {}
+[15.315533] (-) TimerEvent: {}
+[15.416284] (-) TimerEvent: {}
+[15.516972] (-) TimerEvent: {}
+[15.617626] (-) TimerEvent: {}
+[15.718372] (-) TimerEvent: {}
+[15.819047] (-) TimerEvent: {}
+[15.919864] (-) TimerEvent: {}
+[16.020795] (-) TimerEvent: {}
+[16.121614] (-) TimerEvent: {}
+[16.222512] (-) TimerEvent: {}
+[16.274351] (my_first_sub) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable subscriber_node\x1b[0m\n'}
+[16.322742] (-) TimerEvent: {}
+[16.423821] (-) TimerEvent: {}
+[16.524326] (-) TimerEvent: {}
+[16.624756] (-) TimerEvent: {}
+[16.725470] (-) TimerEvent: {}
+[16.826305] (-) TimerEvent: {}
+[16.927257] (-) TimerEvent: {}
+[16.944585] (my_first_sub) StdoutLine: {'line': b'[100%] Built target subscriber_node\n'}
+[16.969410] (my_first_sub) CommandEnded: {'returncode': 0}
+[16.973873] (my_first_sub) JobProgress: {'identifier': 'my_first_sub', 'progress': 'install'}
+[16.987868] (my_first_sub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04/src'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1563'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1703'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '25949'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21259'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/1677,unix/leosmacpro-linux:/tmp/.ICE-unix/1677'), ('INVOCATION_ID', 'b7474978d85243958e61b4179c0eb381'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HIDBE3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_sub'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/home/leoxia/Code/XJTU-RMV-Task04/build/my_first_package:/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[17.003678] (my_first_sub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.004540] (my_first_sub) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[17.005754] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/include/subscriber_node\n'}
+[17.020325] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/package_run_dependencies/my_first_sub\n'}
+[17.027450] (-) TimerEvent: {}
+[17.034701] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/parent_prefix_path/my_first_sub\n'}
+[17.054398] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.sh\n'}
+[17.065379] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/ament_prefix_path.dsv\n'}
+[17.078865] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.sh\n'}
+[17.093133] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/environment/path.dsv\n'}
+[17.107605] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.bash\n'}
+[17.121311] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.sh\n'}
+[17.127719] (-) TimerEvent: {}
+[17.137539] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.zsh\n'}
+[17.151535] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/local_setup.dsv\n'}
+[17.166279] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.dsv\n'}
+[17.181084] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/ament_index/resource_index/packages/my_first_sub\n'}
+[17.198288] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig.cmake\n'}
+[17.215704] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/cmake/my_first_subConfig-version.cmake\n'}
+[17.227809] (-) TimerEvent: {}
+[17.232749] (my_first_sub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/install/my_first_sub/share/my_first_sub/package.xml\n'}
+[17.253639] (my_first_sub) CommandEnded: {'returncode': 0}
+[17.274853] (my_first_sub) JobEnded: {'identifier': 'my_first_sub', 'rc': 0}
+[17.276310] (-) EventReactorShutdown: {}
