@@ -1,0 +1,19 @@
+[0.025s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[0.240s] [35m[1mConsolidate compiler generated dependencies of target hik_camera_node[0m
+[0.277s] [ 33%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_driver.cpp.o[0m
+[3.918s] [ 66%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o[0m
+[10.082s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:[m[K In member function ‘[01m[Kvoid HikCameraNode::timerCallback()[m[K’:
+[10.083s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:169:14:[m[K [01;31m[Kerror: [m[K‘[01m[KreconnectCamera[m[K’ was not declared in this scope
+[10.084s]   169 |         if (![01;31m[KreconnectCamera[m[K())
+[10.084s]       |              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[10.099s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:173:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfailure_count[m[K’ was not declared in this scope; did you mean ‘[01m[Kfailure_cnt[m[K’?
+[10.099s]   173 |         [01;31m[Kfailure_count[m[K = 0;  // 重置计数
+[10.099s]       |         [01;31m[K^~~~~~~~~~~~~[m[K
+[10.099s]       |         [32m[Kfailure_cnt[m[K
+[10.099s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:177:40:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+[10.099s]   177 |     bool HikCameraNode::reconnectCamera[01;31m[K([m[K)
+[10.099s]       |                                        [01;31m[K^[m[K
+[13.444s] gmake[2]: *** [CMakeFiles/hik_camera_node.dir/build.make:90: CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o] Error 1
+[13.445s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hik_camera_node.dir/all] Error 2
+[13.446s] gmake: *** [Makefile:146: all] Error 2
+[13.480s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4

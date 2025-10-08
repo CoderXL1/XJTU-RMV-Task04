@@ -1,0 +1,27 @@
+[0.029s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[0.229s] [35m[1mConsolidate compiler generated dependencies of target hik_camera_node[0m
+[0.266s] [ 33%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o[0m
+[12.970s] [ 66%] [32m[1mLinking CXX executable hik_camera_node[0m
+[14.263s] [100%] Built target hik_camera_node
+[14.287s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[14.313s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera
+[14.334s] -- Install configuration: ""
+[14.338s] -- Execute custom install script
+[14.340s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/lib/hik_camera/hik_camera_node
+[14.344s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/launch/launch.py
+[14.346s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/package_run_dependencies/hik_camera
+[14.347s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/parent_prefix_path/hik_camera
+[14.349s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.sh
+[14.350s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.dsv
+[14.352s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.sh
+[14.352s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.dsv
+[14.352s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.bash
+[14.354s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.sh
+[14.355s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.zsh
+[14.355s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.dsv
+[14.355s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.dsv
+[14.376s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/packages/hik_camera
+[14.377s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig.cmake
+[14.378s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig-version.cmake
+[14.379s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.xml
+[14.382s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera

@@ -1,0 +1,160 @@
+[0.000000] (-) TimerEvent: {}
+[0.001624] (hik_camera) JobQueued: {'identifier': 'hik_camera', 'dependencies': OrderedDict()}
+[0.001702] (hik_camera) JobStarted: {'identifier': 'hik_camera'}
+[0.023043] (hik_camera) JobProgress: {'identifier': 'hik_camera', 'progress': 'cmake'}
+[0.025296] (hik_camera) JobProgress: {'identifier': 'hik_camera', 'progress': 'build'}
+[0.025396] (hik_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera', '--', '-j4', '-l4'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '3013'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '3161'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3886'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21434'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/3128,unix/leosmacpro-linux:/tmp/.ICE-unix/3128'), ('INVOCATION_ID', 'f64e51bab8c94d01996a5a4033efa8ae'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-bc6851d370f5ed6e.txt'), ('PYTHONSTARTUP', '/home/leoxia/.config/Code/User/workspaceStorage/baf3443a4131fc0c83eeb89bb8f92a6f/ms-python.python/pythonrc.py'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FFHVD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble')]), 'shell': False}
+[0.099049] (-) TimerEvent: {}
+[0.199532] (-) TimerEvent: {}
+[0.241070] (hik_camera) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target hik_camera_node\x1b[0m\n'}
+[0.278701] (hik_camera) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_driver.cpp.o\x1b[0m\n'}
+[0.299893] (-) TimerEvent: {}
+[0.400496] (-) TimerEvent: {}
+[0.501026] (-) TimerEvent: {}
+[0.601517] (-) TimerEvent: {}
+[0.703051] (-) TimerEvent: {}
+[0.804180] (-) TimerEvent: {}
+[0.905844] (-) TimerEvent: {}
+[1.006501] (-) TimerEvent: {}
+[1.107107] (-) TimerEvent: {}
+[1.208031] (-) TimerEvent: {}
+[1.309427] (-) TimerEvent: {}
+[1.411048] (-) TimerEvent: {}
+[1.514074] (-) TimerEvent: {}
+[1.614505] (-) TimerEvent: {}
+[1.715112] (-) TimerEvent: {}
+[1.816397] (-) TimerEvent: {}
+[1.917363] (-) TimerEvent: {}
+[2.018380] (-) TimerEvent: {}
+[2.119038] (-) TimerEvent: {}
+[2.219501] (-) TimerEvent: {}
+[2.320179] (-) TimerEvent: {}
+[2.421136] (-) TimerEvent: {}
+[2.521714] (-) TimerEvent: {}
+[2.623216] (-) TimerEvent: {}
+[2.723963] (-) TimerEvent: {}
+[2.824851] (-) TimerEvent: {}
+[2.926461] (-) TimerEvent: {}
+[3.027687] (-) TimerEvent: {}
+[3.128645] (-) TimerEvent: {}
+[3.230012] (-) TimerEvent: {}
+[3.330512] (-) TimerEvent: {}
+[3.431638] (-) TimerEvent: {}
+[3.532600] (-) TimerEvent: {}
+[3.633446] (-) TimerEvent: {}
+[3.734017] (-) TimerEvent: {}
+[3.834851] (-) TimerEvent: {}
+[3.919618] (hik_camera) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o\x1b[0m\n'}
+[3.935136] (-) TimerEvent: {}
+[4.036622] (-) TimerEvent: {}
+[4.137475] (-) TimerEvent: {}
+[4.238635] (-) TimerEvent: {}
+[4.339312] (-) TimerEvent: {}
+[4.440298] (-) TimerEvent: {}
+[4.543319] (-) TimerEvent: {}
+[4.643837] (-) TimerEvent: {}
+[4.744642] (-) TimerEvent: {}
+[4.845330] (-) TimerEvent: {}
+[4.947187] (-) TimerEvent: {}
+[5.047802] (-) TimerEvent: {}
+[5.148672] (-) TimerEvent: {}
+[5.249331] (-) TimerEvent: {}
+[5.350083] (-) TimerEvent: {}
+[5.451273] (-) TimerEvent: {}
+[5.552021] (-) TimerEvent: {}
+[5.652975] (-) TimerEvent: {}
+[5.754222] (-) TimerEvent: {}
+[5.855563] (-) TimerEvent: {}
+[5.956087] (-) TimerEvent: {}
+[6.056541] (-) TimerEvent: {}
+[6.157305] (-) TimerEvent: {}
+[6.258024] (-) TimerEvent: {}
+[6.358442] (-) TimerEvent: {}
+[6.458960] (-) TimerEvent: {}
+[6.559599] (-) TimerEvent: {}
+[6.660444] (-) TimerEvent: {}
+[6.761594] (-) TimerEvent: {}
+[6.862016] (-) TimerEvent: {}
+[6.962944] (-) TimerEvent: {}
+[7.063699] (-) TimerEvent: {}
+[7.166065] (-) TimerEvent: {}
+[7.267814] (-) TimerEvent: {}
+[7.368386] (-) TimerEvent: {}
+[7.469059] (-) TimerEvent: {}
+[7.569563] (-) TimerEvent: {}
+[7.670482] (-) TimerEvent: {}
+[7.771466] (-) TimerEvent: {}
+[7.872459] (-) TimerEvent: {}
+[7.972953] (-) TimerEvent: {}
+[8.073775] (-) TimerEvent: {}
+[8.176312] (-) TimerEvent: {}
+[8.278300] (-) TimerEvent: {}
+[8.379003] (-) TimerEvent: {}
+[8.479448] (-) TimerEvent: {}
+[8.581000] (-) TimerEvent: {}
+[8.681430] (-) TimerEvent: {}
+[8.781980] (-) TimerEvent: {}
+[8.883402] (-) TimerEvent: {}
+[8.984098] (-) TimerEvent: {}
+[9.085008] (-) TimerEvent: {}
+[9.186021] (-) TimerEvent: {}
+[9.287009] (-) TimerEvent: {}
+[9.388255] (-) TimerEvent: {}
+[9.491302] (-) TimerEvent: {}
+[9.591797] (-) TimerEvent: {}
+[9.692985] (-) TimerEvent: {}
+[9.795344] (-) TimerEvent: {}
+[9.895867] (-) TimerEvent: {}
+[9.996778] (-) TimerEvent: {}
+[10.082772] (hik_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid HikCameraNode::timerCallback()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.084270] (hik_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:169:14:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KreconnectCamera\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[10.085230] (hik_camera) StderrLine: {'line': b'  169 |         if (!\x1b[01;31m\x1b[KreconnectCamera\x1b[m\x1b[K())\n'}
+[10.085347] (hik_camera) StderrLine: {'line': b'      |              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.097007] (-) TimerEvent: {}
+[10.100152] (hik_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:173:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kfailure_count\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kfailure_cnt\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[10.100420] (hik_camera) StderrLine: {'line': b'  173 |         \x1b[01;31m\x1b[Kfailure_count\x1b[m\x1b[K = 0;  // \xe9\x87\x8d\xe7\xbd\xae\xe8\xae\xa1\xe6\x95\xb0\n'}
+[10.100538] (hik_camera) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.100638] (hik_camera) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kfailure_cnt\x1b[m\x1b[K\n'}
+[10.100734] (hik_camera) StderrLine: {'line': b'\x1b[01m\x1b[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:177:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kqualified-id in declaration before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[10.100835] (hik_camera) StderrLine: {'line': b'  177 |     bool HikCameraNode::reconnectCamera\x1b[01;31m\x1b[K(\x1b[m\x1b[K)\n'}
+[10.100930] (hik_camera) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[10.197261] (-) TimerEvent: {}
+[10.297933] (-) TimerEvent: {}
+[10.398422] (-) TimerEvent: {}
+[10.499198] (-) TimerEvent: {}
+[10.600006] (-) TimerEvent: {}
+[10.700692] (-) TimerEvent: {}
+[10.801701] (-) TimerEvent: {}
+[10.902801] (-) TimerEvent: {}
+[11.003823] (-) TimerEvent: {}
+[11.104811] (-) TimerEvent: {}
+[11.206403] (-) TimerEvent: {}
+[11.306846] (-) TimerEvent: {}
+[11.408825] (-) TimerEvent: {}
+[11.512012] (-) TimerEvent: {}
+[11.612455] (-) TimerEvent: {}
+[11.713230] (-) TimerEvent: {}
+[11.814088] (-) TimerEvent: {}
+[11.914825] (-) TimerEvent: {}
+[12.016818] (-) TimerEvent: {}
+[12.117421] (-) TimerEvent: {}
+[12.218064] (-) TimerEvent: {}
+[12.318672] (-) TimerEvent: {}
+[12.419285] (-) TimerEvent: {}
+[12.521132] (-) TimerEvent: {}
+[12.621738] (-) TimerEvent: {}
+[12.724837] (-) TimerEvent: {}
+[12.826004] (-) TimerEvent: {}
+[12.926701] (-) TimerEvent: {}
+[13.027267] (-) TimerEvent: {}
+[13.129114] (-) TimerEvent: {}
+[13.229576] (-) TimerEvent: {}
+[13.330085] (-) TimerEvent: {}
+[13.431016] (-) TimerEvent: {}
+[13.445774] (hik_camera) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/hik_camera_node.dir/build.make:90: CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o] Error 1\n'}
+[13.446510] (hik_camera) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hik_camera_node.dir/all] Error 2\n'}
+[13.447176] (hik_camera) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[13.480397] (hik_camera) CommandEnded: {'returncode': 2}
+[13.531238] (-) TimerEvent: {}
+[13.534593] (hik_camera) JobEnded: {'identifier': 'hik_camera', 'rc': 2}
+[13.545833] (-) EventReactorShutdown: {}

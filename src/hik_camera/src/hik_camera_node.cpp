@@ -22,7 +22,7 @@ public:
     }
 
     // 设置相机参数
-    this->declare_parameter<std::string>("pixel_format", "BayerRG8");
+    this->declare_parameter<std::string>("pixel_format", "RGB8Packed");
     this->declare_parameter<double>("gain", 10.0);
     this->declare_parameter<double>("exposure_time", 5000.0);
     this->declare_parameter<double>("fps", 30.0);
@@ -33,7 +33,7 @@ public:
     auto exposure = get_parameter("exposure_time").as_double();
     auto fps = get_parameter("fps").as_double();
 
-   if(!(//driver_->setPixelFormat(pixel_format)&&
+   if(!(driver_->setPixelFormat(pixel_format)&&
     driver_->setGain(gain)&&
     driver_->setExposure(exposure)&&
     driver_->setFPS(fps)
@@ -84,7 +84,7 @@ public:
   {
       rcl_interfaces::msg::SetParametersResult result;
       result.successful = true;
-
+      driver_->stopGrabbing();  // 停止抓取以便安全修改参数
       for (const auto &param : params) {
           if (param.get_name() == "gain") {
               driver_->setGain(param.as_double());
@@ -96,6 +96,7 @@ public:
               driver_->setPixelFormat(param.as_string());
           }
       }
+      driver_->startGrabbing();  // 恢复抓取
       return result;
   }
   static void __stdcall ImageCallback(unsigned char* pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
@@ -116,19 +117,22 @@ public:
         encoding = "bgr8";
     }
     else if (info.enPixelType == PixelType_Gvsp_RGB8_Packed) {
+        // RCLCPP_INFO(self->get_logger(), "RGB8 detected");
         cv::Mat temp(info.nHeight, info.nWidth, CV_8UC3);
+        // image = cv::Mat(info.nHeight, info.nWidth, CV_8UC3);
         memcpy(temp.data, pData, info.nWidth * info.nHeight * 3);
         cv::cvtColor(temp, image, cv::COLOR_RGB2BGR);
         encoding = "bgr8";
     }
     else if (info.enPixelType == PixelType_Gvsp_BayerRG8) {
+        RCLCPP_INFO(self->get_logger(), "BayerRG8 detected");
         cv::Mat bayer(info.nHeight, info.nWidth, CV_8UC1);
         memcpy(bayer.data, pData, info.nWidth * info.nHeight);
         cv::cvtColor(bayer, image, cv::COLOR_BayerRG2BGR);
         encoding = "bgr8";
     }
     else {
-        RCLCPP_ERROR(self->get_logger(), "Unsupported pixel type: %d", info.enPixelType);
+        RCLCPP_ERROR(self->get_logger(), "Unsupported pixel type: %ld", info.enPixelType);
         return;
     }
 
@@ -139,22 +143,87 @@ public:
 
     auto msg = cv_bridge::CvImage(header, encoding, image).toImageMsg();
     //Key Debugging information
-    /*RCLCPP_INFO(self->get_logger(),
+    RCLCPP_INFO(self->get_logger(),
     "Publishing image: %dx%d, step=%d, data=%zu",
-    msg->width, msg->height, msg->step, msg->data.size());*/
+    msg->width, msg->height, msg->step, msg->data.size());
     self->img_pub_->publish(*msg);
-}
+  }
 
 private:
 
+  bool reconnectCamera()
+  {
+    driver_->closeCamera();
+
+    // 等待一点时间避免接口未释放
+    std::this_thread::sleep_for(std::chrono::milliseconds(500));
+
+    if (!driver_->openCamera())
+    {
+      RCLCPP_ERROR(this->get_logger(), "Failed to reopen camera device.");
+      return false;
+    }
+    // 恢复上次参数
+    if (!driver_->setPixelFormat(get_parameter("pixel_format").as_string()))
+    {
+      RCLCPP_WARN(this->get_logger(), "Failed to restore pixel format setting.");
+      return false;
+    }
+    if (!driver_->setGain(get_parameter("gain").as_double())) 
+    {
+      RCLCPP_WARN(this->get_logger(), "Failed to restore gain setting.");
+      return false;
+    }
+    if (!driver_->setFPS(get_parameter("fps").as_double()))
+    {
+      RCLCPP_WARN(this->get_logger(), "Failed to restore frame rate setting.");
+      return false;
+    }
+
+    if (!driver_->appendCallback(HikCameraNode::ImageCallback, this))
+    {
+      RCLCPP_ERROR(this->get_logger(), "Failed to re-register image callback.");
+      return false;
+    }
+    if (!driver_->startGrabbing())
+    {
+      RCLCPP_ERROR(this->get_logger(), "Failed to restart grabbing.");
+      return false;
+    }
+
+    RCLCPP_INFO(this->get_logger(), "Camera reconnected and grabbing restarted.");
+    return true;
+  }
+
   void timerCallback()
   {
+    const int max_failures = 2;
+    static int failure_cnt = 0;
     float fps;
     if(!driver_->getFPS(fps))
     {
-      RCLCPP_ERROR(this->get_logger(), "Failed to get FPS from camera driver.");
+      if(failure_cnt<max_failures)
+      {
+        RCLCPP_ERROR(this->get_logger(), "Failed to get FPS from camera driver.");
+        failure_cnt++;
+      }
+      else
+      {
+        if(failure_cnt==max_failures)
+        {
+          RCLCPP_ERROR(this->get_logger(), "Camera appears disconnected. Attempting reconnection...");
+          failure_cnt++;
+        }
+        if(!reconnectCamera())
+        {
+          RCLCPP_FATAL(this->get_logger(), "Reconnection failed. Will retry next cycle.");
+        }
+        else
+          failure_cnt = 0;  // 重置计数
+      }
       return;
     }
+
     auto msg = std_msgs::msg::Float32();
     msg.data = fps;
     fps_pub_->publish(msg);

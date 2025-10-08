@@ -9,7 +9,7 @@ def generate_launch_description():
     ld = LaunchDescription()
 
     # 定义要启动的节点
-    talker_node = Node(
+    hik_camera_node = Node(
         package='hik_camera',
         executable='hik_camera_node',
         # name='my_talker_1'  # 可选：为节点设置一个自定义名称
@@ -22,7 +22,7 @@ def generate_launch_description():
     # )
 
     # 将节点添加到LaunchDescription中
-    ld.add_action(talker_node)
+    ld.add_action(hik_camera_node)
     # ld.add_action(listener_node)
 
     # 返回LaunchDescription对象

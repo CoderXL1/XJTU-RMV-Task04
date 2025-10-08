@@ -1,0 +1,16 @@
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:154:24:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  154 |   bool reconnectCamera([01;31m[K)[m[Kbool reconnectCamera()
+      |                        [01;31m[K^[m[K
+      |                         [32m[K;[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:154:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kbool HikCameraNode::reconnectCamera()[m[K’ cannot be overloaded with ‘[01m[Kbool HikCameraNode::reconnectCamera()[m[K’
+  154 |   bool reconnectCamera()bool [01;31m[KreconnectCamera[m[K()
+      |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:154:8:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kbool HikCameraNode::reconnectCamera()[m[K’
+  154 |   bool [01;36m[KreconnectCamera[m[K()bool reconnectCamera()
+      |        [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:197:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+  197 |   [01;31m[K{[m[K
+      |   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/hik_camera_node.dir/build.make:90: CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hik_camera_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

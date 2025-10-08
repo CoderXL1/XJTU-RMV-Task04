@@ -8,10 +8,14 @@ inline bool HikCameraDriver::Check(int nRet)
     return nRet == MV_OK;
 }
 
-HikCameraDriver::HikCameraDriver() : handle_(nullptr) {}
+HikCameraDriver::HikCameraDriver() : handle_(nullptr) 
+{
+    MV_CC_Initialize();
+}
 
 HikCameraDriver::~HikCameraDriver() {
     closeCamera();
+    MV_CC_Finalize();
 }
 
 bool HikCameraDriver::openCamera(uint32_t index) {
@@ -67,7 +71,7 @@ void HikCameraDriver::closeCamera() {
         MV_CC_StopGrabbing(handle_);
         MV_CC_CloseDevice(handle_);
         MV_CC_DestroyHandle(handle_);
-        MV_CC_Finalize();
+        // MV_CC_Finalize();
         std::cout << "Camera closed successfully!" << std::endl;
         handle_ = nullptr;
     }
@@ -110,18 +114,19 @@ bool HikCameraDriver::setExposure(int value) {
 bool HikCameraDriver::setGain(int value) {
     if (!handle_) return false;
     int nRet = MV_CC_SetFloatValue(handle_, "Gain", value);
-    return nRet == MV_OK;
+    return Check(nRet);
 }
 
 bool HikCameraDriver::setFPS(float fps) {
     if (!handle_) return false;
     int nRet = MV_CC_SetFloatValue(handle_, "AcquisitionFrameRate", fps);
-    return nRet == MV_OK;
+    return Check(nRet);
 }
 
 bool HikCameraDriver::setPixelFormat(std::string pixelFormat) {
     if (!handle_) return false;
-    return MV_CC_SetEnumValueByString(handle_, "PixelFormat", pixelFormat.c_str()) == MV_OK;
+    int nRet = MV_CC_SetEnumValueByString(handle_, "PixelFormat", pixelFormat.c_str());
+    return Check(nRet);
 }
 
 bool HikCameraDriver::getFPS(float &fps) {
