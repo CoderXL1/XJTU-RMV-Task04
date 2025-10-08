@@ -1,0 +1,183 @@
+[0.000000] (-) TimerEvent: {}
+[0.001561] (hik_camera) JobQueued: {'identifier': 'hik_camera', 'dependencies': OrderedDict()}
+[0.001663] (hik_camera) JobStarted: {'identifier': 'hik_camera'}
+[0.024766] (hik_camera) JobProgress: {'identifier': 'hik_camera', 'progress': 'cmake'}
+[0.028768] (hik_camera) JobProgress: {'identifier': 'hik_camera', 'progress': 'build'}
+[0.028923] (hik_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera', '--', '-j4', '-l4'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '3013'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '3161'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3886'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21434'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/3128,unix/leosmacpro-linux:/tmp/.ICE-unix/3128'), ('INVOCATION_ID', 'f64e51bab8c94d01996a5a4033efa8ae'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-bc6851d370f5ed6e.txt'), ('PYTHONSTARTUP', '/home/leoxia/.config/Code/User/workspaceStorage/baf3443a4131fc0c83eeb89bb8f92a6f/ms-python.python/pythonrc.py'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FFHVD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble')]), 'shell': False}
+[0.100023] (-) TimerEvent: {}
+[0.200947] (-) TimerEvent: {}
+[0.281670] (hik_camera) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target hik_camera_node\x1b[0m\n'}
+[0.301959] (-) TimerEvent: {}
+[0.333610] (hik_camera) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_driver.cpp.o\x1b[0m\n'}
+[0.334905] (hik_camera) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o\x1b[0m\n'}
+[0.402104] (-) TimerEvent: {}
+[0.502514] (-) TimerEvent: {}
+[0.605027] (-) TimerEvent: {}
+[0.705547] (-) TimerEvent: {}
+[0.805972] (-) TimerEvent: {}
+[0.907735] (-) TimerEvent: {}
+[1.009322] (-) TimerEvent: {}
+[1.110475] (-) TimerEvent: {}
+[1.211896] (-) TimerEvent: {}
+[1.312906] (-) TimerEvent: {}
+[1.414051] (-) TimerEvent: {}
+[1.515155] (-) TimerEvent: {}
+[1.615759] (-) TimerEvent: {}
+[1.718049] (-) TimerEvent: {}
+[1.818530] (-) TimerEvent: {}
+[1.919556] (-) TimerEvent: {}
+[2.021230] (-) TimerEvent: {}
+[2.121708] (-) TimerEvent: {}
+[2.223966] (-) TimerEvent: {}
+[2.324433] (-) TimerEvent: {}
+[2.426512] (-) TimerEvent: {}
+[2.530069] (-) TimerEvent: {}
+[2.632463] (-) TimerEvent: {}
+[2.733054] (-) TimerEvent: {}
+[2.841440] (-) TimerEvent: {}
+[2.941968] (-) TimerEvent: {}
+[3.043755] (-) TimerEvent: {}
+[3.144280] (-) TimerEvent: {}
+[3.247390] (-) TimerEvent: {}
+[3.348005] (-) TimerEvent: {}
+[3.449072] (-) TimerEvent: {}
+[3.549937] (-) TimerEvent: {}
+[3.651137] (-) TimerEvent: {}
+[3.752181] (-) TimerEvent: {}
+[3.853614] (-) TimerEvent: {}
+[3.955060] (-) TimerEvent: {}
+[4.057627] (-) TimerEvent: {}
+[4.158508] (-) TimerEvent: {}
+[4.259674] (-) TimerEvent: {}
+[4.361523] (-) TimerEvent: {}
+[4.463181] (-) TimerEvent: {}
+[4.567091] (-) TimerEvent: {}
+[4.668151] (-) TimerEvent: {}
+[4.769483] (-) TimerEvent: {}
+[4.869949] (-) TimerEvent: {}
+[4.970682] (-) TimerEvent: {}
+[5.071569] (-) TimerEvent: {}
+[5.172372] (-) TimerEvent: {}
+[5.273090] (-) TimerEvent: {}
+[5.373700] (-) TimerEvent: {}
+[5.475034] (-) TimerEvent: {}
+[5.576584] (-) TimerEvent: {}
+[5.677090] (-) TimerEvent: {}
+[5.778233] (-) TimerEvent: {}
+[5.880216] (-) TimerEvent: {}
+[5.980703] (-) TimerEvent: {}
+[6.081395] (-) TimerEvent: {}
+[6.181951] (-) TimerEvent: {}
+[6.282954] (-) TimerEvent: {}
+[6.383985] (-) TimerEvent: {}
+[6.484571] (-) TimerEvent: {}
+[6.585426] (-) TimerEvent: {}
+[6.688131] (-) TimerEvent: {}
+[6.789455] (-) TimerEvent: {}
+[6.890448] (-) TimerEvent: {}
+[6.991313] (-) TimerEvent: {}
+[7.091916] (-) TimerEvent: {}
+[7.194092] (-) TimerEvent: {}
+[7.294547] (-) TimerEvent: {}
+[7.395273] (-) TimerEvent: {}
+[7.496433] (-) TimerEvent: {}
+[7.596960] (-) TimerEvent: {}
+[7.697488] (-) TimerEvent: {}
+[7.798018] (-) TimerEvent: {}
+[7.899581] (-) TimerEvent: {}
+[8.000050] (-) TimerEvent: {}
+[8.100473] (-) TimerEvent: {}
+[8.200982] (-) TimerEvent: {}
+[8.301598] (-) TimerEvent: {}
+[8.402611] (-) TimerEvent: {}
+[8.503133] (-) TimerEvent: {}
+[8.604380] (-) TimerEvent: {}
+[8.704920] (-) TimerEvent: {}
+[8.805489] (-) TimerEvent: {}
+[8.906046] (-) TimerEvent: {}
+[9.006545] (-) TimerEvent: {}
+[9.107159] (-) TimerEvent: {}
+[9.207876] (-) TimerEvent: {}
+[9.308573] (-) TimerEvent: {}
+[9.409204] (-) TimerEvent: {}
+[9.510032] (-) TimerEvent: {}
+[9.610915] (-) TimerEvent: {}
+[9.711551] (-) TimerEvent: {}
+[9.812535] (-) TimerEvent: {}
+[9.913090] (-) TimerEvent: {}
+[10.013676] (-) TimerEvent: {}
+[10.114228] (-) TimerEvent: {}
+[10.214658] (-) TimerEvent: {}
+[10.315281] (-) TimerEvent: {}
+[10.415710] (-) TimerEvent: {}
+[10.516253] (-) TimerEvent: {}
+[10.616679] (-) TimerEvent: {}
+[10.717248] (-) TimerEvent: {}
+[10.817781] (-) TimerEvent: {}
+[10.918405] (-) TimerEvent: {}
+[11.018906] (-) TimerEvent: {}
+[11.119368] (-) TimerEvent: {}
+[11.219922] (-) TimerEvent: {}
+[11.320427] (-) TimerEvent: {}
+[11.420928] (-) TimerEvent: {}
+[11.521418] (-) TimerEvent: {}
+[11.621971] (-) TimerEvent: {}
+[11.723004] (-) TimerEvent: {}
+[11.823548] (-) TimerEvent: {}
+[11.924436] (-) TimerEvent: {}
+[12.025280] (-) TimerEvent: {}
+[12.128022] (-) TimerEvent: {}
+[12.228495] (-) TimerEvent: {}
+[12.328937] (-) TimerEvent: {}
+[12.429441] (-) TimerEvent: {}
+[12.532172] (-) TimerEvent: {}
+[12.632893] (-) TimerEvent: {}
+[12.734047] (-) TimerEvent: {}
+[12.834536] (-) TimerEvent: {}
+[12.936450] (-) TimerEvent: {}
+[13.036937] (-) TimerEvent: {}
+[13.137470] (-) TimerEvent: {}
+[13.239418] (-) TimerEvent: {}
+[13.340255] (-) TimerEvent: {}
+[13.441256] (-) TimerEvent: {}
+[13.489386] (hik_camera) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable hik_camera_node\x1b[0m\n'}
+[13.541556] (-) TimerEvent: {}
+[13.642704] (-) TimerEvent: {}
+[13.743701] (-) TimerEvent: {}
+[13.844524] (-) TimerEvent: {}
+[13.945447] (-) TimerEvent: {}
+[14.046941] (-) TimerEvent: {}
+[14.147439] (-) TimerEvent: {}
+[14.248221] (-) TimerEvent: {}
+[14.349685] (-) TimerEvent: {}
+[14.450408] (-) TimerEvent: {}
+[14.551594] (-) TimerEvent: {}
+[14.653101] (-) TimerEvent: {}
+[14.720086] (hik_camera) StdoutLine: {'line': b'[100%] Built target hik_camera_node\n'}
+[14.742747] (hik_camera) CommandEnded: {'returncode': 0}
+[14.748076] (hik_camera) JobProgress: {'identifier': 'hik_camera', 'progress': 'install'}
+[14.753332] (-) TimerEvent: {}
+[14.764200] (hik_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '3013'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '3161'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3886'), ('COLORTERM', 'truecolor'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install'), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21434'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/3128,unix/leosmacpro-linux:/tmp/.ICE-unix/3128'), ('INVOCATION_ID', 'f64e51bab8c94d01996a5a4033efa8ae'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-bc6851d370f5ed6e.txt'), ('PYTHONSTARTUP', '/home/leoxia/.config/Code/User/workspaceStorage/baf3443a4131fc0c83eeb89bb8f92a6f/ms-python.python/pythonrc.py'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FFHVD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera:/opt/ros/humble')]), 'shell': False}
+[14.778704] (hik_camera) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[14.781710] (hik_camera) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[14.782753] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/lib/hik_camera/hik_camera_node\n'}
+[14.784791] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/launch/launch.py\n'}
+[14.785704] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/package_run_dependencies/hik_camera\n'}
+[14.786563] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/parent_prefix_path/hik_camera\n'}
+[14.788636] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.sh\n'}
+[14.790318] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.dsv\n'}
+[14.790502] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.sh\n'}
+[14.790617] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.dsv\n'}
+[14.791609] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.bash\n'}
+[14.792211] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.sh\n'}
+[14.792612] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.zsh\n'}
+[14.793168] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.dsv\n'}
+[14.793508] (hik_camera) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.dsv\n'}
+[14.817430] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/packages/hik_camera\n'}
+[14.818516] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig.cmake\n'}
+[14.820422] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig-version.cmake\n'}
+[14.823263] (hik_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.xml\n'}
+[14.824224] (hik_camera) CommandEnded: {'returncode': 0}
+[14.853728] (-) TimerEvent: {}
+[14.878669] (hik_camera) JobEnded: {'identifier': 'hik_camera', 'rc': 0}
+[14.880323] (-) EventReactorShutdown: {}

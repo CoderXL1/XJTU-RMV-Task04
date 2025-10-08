@@ -1,0 +1,11 @@
+[0.029s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target img_pub[0m
+[0.158s] [ 50%] [32mBuilding CXX object CMakeFiles/img_pub.dir/src/img_pub.cpp.o[0m
+[0.688s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/img_pub.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.h: No such file or directory
+[0.689s]     3 | #include [01;31m[K"cv_bridge/cv_bridge.h"[m[K
+[0.689s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.689s] compilation terminated.
+[0.693s] gmake[2]: *** [CMakeFiles/img_pub.dir/build.make:76: CMakeFiles/img_pub.dir/src/img_pub.cpp.o] Error 1
+[0.693s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/img_pub.dir/all] Error 2
+[0.696s] gmake: *** [Makefile:146: all] Error 2
+[0.698s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4

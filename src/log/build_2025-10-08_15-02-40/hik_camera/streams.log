@@ -1,0 +1,40 @@
+[0.039s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[0.248s] [35m[1mConsolidate compiler generated dependencies of target hik_camera_node[0m
+[0.294s] [ 33%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o[0m
+[6.256s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:[m[K In function ‘[01m[Kvoid ImageCallback(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[6.256s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:11:27:[m[K [01;31m[Kerror: [m[K‘[01m[KHikCameraNode[m[K’ does not name a type; did you mean ‘[01m[KHikCameraDriver[m[K’?
+[6.256s]    11 |   auto self = static_cast<[01;31m[KHikCameraNode[m[K*>(pUser);
+[6.256s]       |                           [01;31m[K^~~~~~~~~~~~~[m[K
+[6.256s]       |                           [32m[KHikCameraDriver[m[K
+[6.257s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:11:40:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K>[m[K’ before ‘[01m[K*[m[K’ token
+[6.257s]    11 |   auto self = static_cast<HikCameraNode[01;31m[K*[m[K>(pUser);
+[6.257s]       |                                        [01;31m[K^[m[K
+[6.257s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:11:40:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K([m[K’ before ‘[01m[K*[m[K’ token
+[6.257s]    11 |   auto self = static_cast<HikCameraNode[01;31m[K*[m[K>(pUser);
+[6.257s]       |                                        [01;31m[K^[m[K
+[6.258s]       |                                        [32m[K([m[K
+[6.258s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:11:41:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[6.258s]    11 |   auto self = static_cast<HikCameraNode*[01;31m[K>[m[K(pUser);
+[6.258s]       |                                         [01;31m[K^[m[K
+[6.258s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:11:49:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[6.258s]    11 |   auto self = static_cast<HikCameraNode*>(pUser)[01;31m[K;[m[K
+[6.258s]       |                                                 [01;31m[K^[m[K
+[6.258s]       |                                                 [32m[K)[m[K
+[6.264s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[6.264s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[6.264s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[6.264s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[6.264s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[6.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[6.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[6.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[6.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[6.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[6.265s]                  from [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:2[m[K:
+[6.265s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:41:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.265s]    41 |   [01;31m[KRCLCPP_INFO[m[K(self->get_logger(), "Published one frame.");
+[6.265s]       |   [01;31m[K^~~~~~~~~~~[m[K
+[9.576s] gmake[2]: *** [CMakeFiles/hik_camera_node.dir/build.make:90: CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o] Error 1
+[9.576s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hik_camera_node.dir/all] Error 2
+[9.577s] gmake: *** [Makefile:146: all] Error 2
+[9.586s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4

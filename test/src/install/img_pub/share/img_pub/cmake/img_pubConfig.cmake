@@ -1,0 +1,1 @@
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/ament_cmake_core/img_pubConfig.cmake

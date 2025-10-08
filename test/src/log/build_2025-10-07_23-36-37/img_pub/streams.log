@@ -1,0 +1,46 @@
+[0.015s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4
+[0.068s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.298s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.340s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.414s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.423s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.440s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.472s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.501s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.586s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.591s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.758s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.882s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.969s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.978s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.130s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.132s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.133s] -- Configured cppcheck include dirs: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/include
+[1.133s] -- Configured cppcheck exclude dirs and/or files: 
+[1.135s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.135s] -- Configured cpplint exclude dirs and/or files: 
+[1.135s] -- Added test 'lint_cmake' to check CMake code style
+[1.137s] -- Added test 'uncrustify' to check C / C++ code style
+[1.137s] -- Configured uncrustify additional arguments: 
+[1.138s] -- Added test 'xmllint' to check XML markup files
+[1.142s] -- Configuring done
+[1.177s] -- Generating done
+[1.183s] -- Build files have been written to: /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub
+[1.241s] [35m[1mConsolidate compiler generated dependencies of target img_pub[0m
+[1.275s] [ 50%] [32mBuilding CXX object CMakeFiles/img_pub.dir/src/img_pub.cpp.o[0m
+[11.050s] [100%] [32m[1mLinking CXX executable img_pub[0m
+[12.183s] [100%] Built target img_pub
+[12.200s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4
+[12.221s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub
+[12.231s] -- Install configuration: ""
+[12.233s] -- Execute custom install script
+[12.233s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/install/img_pub/lib/img_pub/img_pub
+[12.250s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:100 (message):
+[12.250s]   ament_cmake_symlink_install_directory() can't find
+[12.250s]   '/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/launch/'
+[12.250s] Call Stack (most recent call first):
+[12.251s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:320 (ament_cmake_symlink_install_directory)
+[12.251s]   cmake_install.cmake:46 (include)
+[12.251s] 
+[12.251s] [0m
+[12.253s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub

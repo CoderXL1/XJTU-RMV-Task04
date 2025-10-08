@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target hik_camera_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_driver.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o[0m
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:[m[K In constructor ‘[01m[KHikCameraNode::HikCameraNode()[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:42:29:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kvoid (*)(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’ {aka ‘[01m[Kvoid (*)(unsigned char*, _MV_FRAME_OUT_INFO_EX_*, void*)[m[K’} to ‘[01m[Kvoid (**)(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’ {aka ‘[01m[Kvoid (**)(unsigned char*, _MV_FRAME_OUT_INFO_EX_*, void*)[m[K’}
+   42 |     driver_->appendCallback([01;31m[K&HikCameraNode::ImageCallback[m[K, this);
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                             [01;31m[K|[m[K
+      |                             [01;31m[Kvoid (*)(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*) {aka void (*)(unsigned char*, _MV_FRAME_OUT_INFO_EX_*, void*)}[m[K
+In file included from [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:7[m[K:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.hpp:18:43:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kbool HikCameraDriver::appendCallback(void (**)(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*), void*)[m[K’
+   18 |     bool appendCallback([01;36m[KMvImageCallbackEx*callback[m[K, void* user = nullptr);
+      |                         [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/hik_camera_node.dir/build.make:90: CMakeFiles/hik_camera_node.dir/src/hik_camera_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hik_camera_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

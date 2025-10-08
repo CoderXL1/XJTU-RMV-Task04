@@ -1,0 +1,10 @@
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/camera_test_uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/camera_test.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/test.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/edit_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/rebuild_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/list_install_components.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/install.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/install/local.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test/CMakeFiles/install/strip.dir

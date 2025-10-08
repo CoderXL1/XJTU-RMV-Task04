@@ -1,0 +1,10 @@
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/img_pub_uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/img_pub.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/test.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/edit_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/rebuild_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/list_install_components.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/install.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/install/local.dir
+/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub/CMakeFiles/install/strip.dir

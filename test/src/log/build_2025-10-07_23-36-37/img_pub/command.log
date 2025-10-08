@@ -1,0 +1,4 @@
+Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4
+Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub -- -j4 -l4
+Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub
+Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub

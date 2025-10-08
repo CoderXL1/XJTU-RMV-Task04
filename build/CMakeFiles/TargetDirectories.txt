@@ -1,0 +1,10 @@
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/hik_camera_uninstall.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/hik_camera_node.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/test.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/edit_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/rebuild_cache.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/list_install_components.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/install.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/install/local.dir
+/home/leoxia/Code/XJTU-RMV-Task04/build/CMakeFiles/install/strip.dir

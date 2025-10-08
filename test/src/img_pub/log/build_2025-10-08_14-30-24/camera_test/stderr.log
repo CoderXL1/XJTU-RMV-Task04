@@ -1,0 +1,15 @@
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:[m[K In function ‘[01m[Kvoid ImageCallBackEx(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:69:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   69 | void __stdcall ImageCallBackEx([01;35m[Kunsigned char * pData[m[K, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
+      |                                [01;35m[K~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:69:95:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpUser[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   69 | void __stdcall ImageCallBackEx(unsigned char * pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, [01;35m[Kvoid* pUser[m[K)
+      |                                                                                         [01;35m[K~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:119:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint*[m[K’, but argument 2 has type ‘[01m[Kunsigned int*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  119 |         scanf("[01;35m[K%d[m[K", [32m[K&nIndex[m[K);
+      |                [01;35m[K~^[m[K   [32m[K~~~~~~~[m[K
+      |                 [01;35m[K|[m[K   [32m[K|[m[K
+      |                 [01;35m[K|[m[K   [32m[Kunsigned int*[m[K
+      |                 [01;35m[Kint*[m[K
+      |                [32m[K%d[m[K

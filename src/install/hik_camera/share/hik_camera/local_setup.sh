@@ -1,0 +1,1 @@
+/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera/ament_cmake_environment_hooks/local_setup.sh

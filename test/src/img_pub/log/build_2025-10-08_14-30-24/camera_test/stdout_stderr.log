@@ -1,0 +1,54 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/build/camera_test
+[ 50%] [32mBuilding CXX object CMakeFiles/camera_test.dir/src/camera_test.cpp.o[0m
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:[m[K In function ‘[01m[Kvoid ImageCallBackEx(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:69:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   69 | void __stdcall ImageCallBackEx([01;35m[Kunsigned char * pData[m[K, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
+      |                                [01;35m[K~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:69:95:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpUser[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   69 | void __stdcall ImageCallBackEx(unsigned char * pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, [01;35m[Kvoid* pUser[m[K)
+      |                                                                                         [01;35m[K~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/camera_test.cpp:119:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint*[m[K’, but argument 2 has type ‘[01m[Kunsigned int*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  119 |         scanf("[01;35m[K%d[m[K", [32m[K&nIndex[m[K);
+      |                [01;35m[K~^[m[K   [32m[K~~~~~~~[m[K
+      |                 [01;35m[K|[m[K   [32m[K|[m[K
+      |                 [01;35m[K|[m[K   [32m[Kunsigned int*[m[K
+      |                 [01;35m[Kint*[m[K
+      |                [32m[K%d[m[K
+[100%] [32m[1mLinking CXX executable camera_test[0m
+[100%] Built target camera_test
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/lib/camera_test/camera_test
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/ament_index/resource_index/package_run_dependencies/camera_test
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/ament_index/resource_index/parent_prefix_path/camera_test
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/environment/ament_prefix_path.sh
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/environment/ament_prefix_path.dsv
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/environment/path.sh
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/environment/path.dsv
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/local_setup.bash
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/local_setup.sh
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/local_setup.zsh
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/local_setup.dsv
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/package.dsv
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/ament_index/resource_index/packages/camera_test
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/cmake/camera_testConfig.cmake
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/cmake/camera_testConfig-version.cmake
+-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/install/camera_test/share/camera_test/package.xml

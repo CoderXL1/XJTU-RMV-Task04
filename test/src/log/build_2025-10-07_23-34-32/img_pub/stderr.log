@@ -1,0 +1,7 @@
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/img_pub.cpp:[m[K In member function ‘[01m[Kvoid ImagePublisherNode::timer_callback()[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/src/img_pub.cpp:38:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv_bridge[m[K’ has not been declared
+   38 |       [01;31m[Kcv_bridge[m[K::CvImage(header, "bgr8", image_).toImageMsg();
+      |       [01;31m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/img_pub.dir/build.make:76: CMakeFiles/img_pub.dir/src/img_pub.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/img_pub.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

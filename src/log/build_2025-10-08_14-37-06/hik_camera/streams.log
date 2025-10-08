@@ -1,0 +1,38 @@
+[0.027s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[0.212s] [35m[1mConsolidate compiler generated dependencies of target hik_camera_node[0m
+[0.256s] [ 33%] [32mBuilding CXX object CMakeFiles/hik_camera_node.dir/src/hik_camera_driver.cpp.o[0m
+[2.883s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:[m[K In function ‘[01m[Kvoid ImageCallBackEx(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[2.883s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:97:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.883s]    97 | void __stdcall ImageCallBackEx([01;35m[Kunsigned char * pData[m[K, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
+[2.884s]       |                                [01;35m[K~~~~~~~~~~~~~~~~^~~~~[m[K
+[2.884s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:97:95:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpUser[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.885s]    97 | void __stdcall ImageCallBackEx(unsigned char * pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, [01;35m[Kvoid* pUser[m[K)
+[2.886s]       |                                                                                         [01;35m[K~~~~~~^~~~~[m[K
+[2.887s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:[m[K In member function ‘[01m[Kbool HikCameraDriver::appendCallback(MvImageCallbackEx, void*)[m[K’:
+[2.888s] [01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:106:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcallback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.888s]   106 | bool HikCameraDriver::appendCallback([01;35m[KMvImageCallbackEx callback[m[K, void* pUser)
+[2.888s]       |                                      [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[3.744s] [ 66%] [32m[1mLinking CXX executable hik_camera_node[0m
+[4.353s] [100%] Built target hik_camera_node
+[4.377s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera -- -j4 -l4
+[4.399s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera
+[4.415s] -- Install configuration: ""
+[4.418s] -- Execute custom install script
+[4.419s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/lib/hik_camera/hik_camera_node
+[4.423s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/launch/launch.py
+[4.423s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/package_run_dependencies/hik_camera
+[4.425s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/parent_prefix_path/hik_camera
+[4.426s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.sh
+[4.427s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/ament_prefix_path.dsv
+[4.427s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.sh
+[4.428s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/environment/path.dsv
+[4.428s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.bash
+[4.429s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.sh
+[4.429s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.zsh
+[4.430s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/local_setup.dsv
+[4.430s] -- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.dsv
+[4.448s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/ament_index/resource_index/packages/hik_camera
+[4.448s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig.cmake
+[4.449s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/cmake/hik_cameraConfig-version.cmake
+[4.450s] -- Up-to-date symlink: /home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera/share/hik_camera/package.xml
+[4.453s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera

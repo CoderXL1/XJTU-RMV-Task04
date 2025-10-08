@@ -1,0 +1,31 @@
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:[m[K In function ‘[01m[Kvoid ImageCallBackEx(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:97:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   97 | void __stdcall ImageCallBackEx([01;35m[Kunsigned char * pData[m[K, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
+      |                                [01;35m[K~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:97:95:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpUser[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   97 | void __stdcall ImageCallBackEx(unsigned char * pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, [01;35m[Kvoid* pUser[m[K)
+      |                                                                                         [01;35m[K~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:[m[K In member function ‘[01m[Kbool HikCameraDriver::appendCallback(MvImageCallbackEx, void*)[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_driver.cpp:106:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcallback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  106 | bool HikCameraDriver::appendCallback([01;35m[KMvImageCallbackEx callback[m[K, void* pUser)
+      |                                      [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:[m[K In function ‘[01m[Kvoid ImageCallback(unsigned char*, MV_FRAME_OUT_INFO_EX*, void*)[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:9:45:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpData[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | void __stdcall ImageCallback([01;35m[Kunsigned char* pData[m[K, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)
+      |                              [01;35m[K~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:9:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpFrameInfo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | void __stdcall ImageCallback(unsigned char* pData, [01;35m[KMV_FRAME_OUT_INFO_EX* pFrameInfo[m[K, void* pUser)
+      |                                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:9:92:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpUser[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | void __stdcall ImageCallback(unsigned char* pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, [01;35m[Kvoid* pUser[m[K)
+      |                                                                                      [01;35m[K~~~~~~^~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:[m[K In constructor ‘[01m[KHikCameraNode::HikCameraNode()[m[K’:
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:68:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kgain[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   68 |     auto [01;35m[Kgain[m[K = get_parameter("gain").as_double();
+      |          [01;35m[K^~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:69:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kexposure[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   69 |     auto [01;35m[Kexposure[m[K = get_parameter("exposure_time").as_double();
+      |          [01;35m[K^~~~~~~~[m[K
+[01m[K/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/src/hik_camera_node.cpp:70:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfps[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   70 |     auto [01;35m[Kfps[m[K = get_parameter("fps").as_double();
+      |          [01;35m[K^~~[m[K

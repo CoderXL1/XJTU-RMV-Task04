@@ -1,0 +1,175 @@
+[0.000000] (-) TimerEvent: {}
+[0.000307] (img_pub) JobQueued: {'identifier': 'img_pub', 'dependencies': OrderedDict()}
+[0.000381] (img_pub) JobStarted: {'identifier': 'img_pub'}
+[0.011420] (img_pub) JobProgress: {'identifier': 'img_pub', 'progress': 'cmake'}
+[0.012619] (img_pub) JobProgress: {'identifier': 'img_pub', 'progress': 'build'}
+[0.013937] (img_pub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub', '--', '-j4', '-l4'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('VSCODE_CWD', '/home/leoxia'), ('PYTHON_BASIC_REPL', '1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('_CMAKE_TOOLS_LAUNCH_TERMINAL_PATH', '/usr/bin/zsh'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-92b9da2b-1.10-main.sock'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1584'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1724'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6722'), ('COLORTERM', 'truecolor'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21029'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/1705,unix/leosmacpro-linux:/tmp/.ICE-unix/1705'), ('INVOCATION_ID', 'e8add8f0ffbc48b3bcf493d7bf36c5a6'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-bc6851d370f5ed6e.txt'), ('PYTHONSTARTUP', '/home/leoxia/.config/Code/User/workspaceStorage/baf3443a4131fc0c83eeb89bb8f92a6f/ms-python.python/pythonrc.py'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.UTQ3D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('ELECTRON_RUN_AS_NODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub'), ('_CMAKE_TOOLS_LAUNCH_TERMINAL_TARGET_NAME', 'hik_camera'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('VSCODE_CODE_CACHE_PATH', '/home/leoxia/.config/Code/CachedData/e3a5acfb517a443235981655413d566533107e92'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VSCODE_PID', '6722'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.067935] (img_pub) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.097989] (-) TimerEvent: {}
+[0.198785] (-) TimerEvent: {}
+[0.298081] (img_pub) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.298893] (-) TimerEvent: {}
+[0.339967] (img_pub) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.399192] (-) TimerEvent: {}
+[0.414202] (img_pub) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.423078] (img_pub) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.440725] (img_pub) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.471698] (img_pub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.499375] (-) TimerEvent: {}
+[0.500858] (img_pub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.586477] (img_pub) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.591096] (img_pub) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.599533] (-) TimerEvent: {}
+[0.699912] (-) TimerEvent: {}
+[0.757730] (img_pub) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.800208] (-) TimerEvent: {}
+[0.882329] (img_pub) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.900392] (-) TimerEvent: {}
+[0.969361] (img_pub) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.978506] (img_pub) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.000626] (-) TimerEvent: {}
+[1.101274] (-) TimerEvent: {}
+[1.130060] (img_pub) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.132131] (img_pub) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.133307] (img_pub) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/include\n'}
+[1.133486] (img_pub) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.134901] (img_pub) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.135167] (img_pub) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.135552] (img_pub) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.137299] (img_pub) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.137586] (img_pub) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.138236] (img_pub) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.142194] (img_pub) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.177404] (img_pub) StdoutLine: {'line': b'-- Generating done\n'}
+[1.183513] (img_pub) StdoutLine: {'line': b'-- Build files have been written to: /home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub\n'}
+[1.201471] (-) TimerEvent: {}
+[1.241443] (img_pub) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target img_pub\x1b[0m\n'}
+[1.275149] (img_pub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/img_pub.dir/src/img_pub.cpp.o\x1b[0m\n'}
+[1.303346] (-) TimerEvent: {}
+[1.403830] (-) TimerEvent: {}
+[1.504465] (-) TimerEvent: {}
+[1.604955] (-) TimerEvent: {}
+[1.705464] (-) TimerEvent: {}
+[1.806727] (-) TimerEvent: {}
+[1.907677] (-) TimerEvent: {}
+[2.008738] (-) TimerEvent: {}
+[2.109726] (-) TimerEvent: {}
+[2.210698] (-) TimerEvent: {}
+[2.311667] (-) TimerEvent: {}
+[2.412588] (-) TimerEvent: {}
+[2.513378] (-) TimerEvent: {}
+[2.614201] (-) TimerEvent: {}
+[2.715035] (-) TimerEvent: {}
+[2.815933] (-) TimerEvent: {}
+[2.916755] (-) TimerEvent: {}
+[3.017617] (-) TimerEvent: {}
+[3.118289] (-) TimerEvent: {}
+[3.219036] (-) TimerEvent: {}
+[3.319922] (-) TimerEvent: {}
+[3.420742] (-) TimerEvent: {}
+[3.521629] (-) TimerEvent: {}
+[3.622313] (-) TimerEvent: {}
+[3.723079] (-) TimerEvent: {}
+[3.823871] (-) TimerEvent: {}
+[3.924618] (-) TimerEvent: {}
+[4.025509] (-) TimerEvent: {}
+[4.126191] (-) TimerEvent: {}
+[4.226685] (-) TimerEvent: {}
+[4.327339] (-) TimerEvent: {}
+[4.428720] (-) TimerEvent: {}
+[4.529226] (-) TimerEvent: {}
+[4.629702] (-) TimerEvent: {}
+[4.730269] (-) TimerEvent: {}
+[4.830761] (-) TimerEvent: {}
+[4.931300] (-) TimerEvent: {}
+[5.032083] (-) TimerEvent: {}
+[5.132872] (-) TimerEvent: {}
+[5.233701] (-) TimerEvent: {}
+[5.334616] (-) TimerEvent: {}
+[5.435169] (-) TimerEvent: {}
+[5.535604] (-) TimerEvent: {}
+[5.636589] (-) TimerEvent: {}
+[5.737388] (-) TimerEvent: {}
+[5.838278] (-) TimerEvent: {}
+[5.939210] (-) TimerEvent: {}
+[6.040137] (-) TimerEvent: {}
+[6.141199] (-) TimerEvent: {}
+[6.242077] (-) TimerEvent: {}
+[6.342617] (-) TimerEvent: {}
+[6.443212] (-) TimerEvent: {}
+[6.544207] (-) TimerEvent: {}
+[6.644943] (-) TimerEvent: {}
+[6.745740] (-) TimerEvent: {}
+[6.846471] (-) TimerEvent: {}
+[6.947345] (-) TimerEvent: {}
+[7.048293] (-) TimerEvent: {}
+[7.149178] (-) TimerEvent: {}
+[7.249656] (-) TimerEvent: {}
+[7.350351] (-) TimerEvent: {}
+[7.450800] (-) TimerEvent: {}
+[7.551635] (-) TimerEvent: {}
+[7.652576] (-) TimerEvent: {}
+[7.753251] (-) TimerEvent: {}
+[7.854210] (-) TimerEvent: {}
+[7.955000] (-) TimerEvent: {}
+[8.055991] (-) TimerEvent: {}
+[8.157215] (-) TimerEvent: {}
+[8.258189] (-) TimerEvent: {}
+[8.358988] (-) TimerEvent: {}
+[8.460169] (-) TimerEvent: {}
+[8.560922] (-) TimerEvent: {}
+[8.661746] (-) TimerEvent: {}
+[8.762695] (-) TimerEvent: {}
+[8.863663] (-) TimerEvent: {}
+[8.964582] (-) TimerEvent: {}
+[9.066101] (-) TimerEvent: {}
+[9.168358] (-) TimerEvent: {}
+[9.268794] (-) TimerEvent: {}
+[9.369218] (-) TimerEvent: {}
+[9.470279] (-) TimerEvent: {}
+[9.571367] (-) TimerEvent: {}
+[9.672462] (-) TimerEvent: {}
+[9.773463] (-) TimerEvent: {}
+[9.874291] (-) TimerEvent: {}
+[9.974957] (-) TimerEvent: {}
+[10.076197] (-) TimerEvent: {}
+[10.176884] (-) TimerEvent: {}
+[10.277796] (-) TimerEvent: {}
+[10.378453] (-) TimerEvent: {}
+[10.479179] (-) TimerEvent: {}
+[10.579880] (-) TimerEvent: {}
+[10.680739] (-) TimerEvent: {}
+[10.781367] (-) TimerEvent: {}
+[10.883202] (-) TimerEvent: {}
+[10.983849] (-) TimerEvent: {}
+[11.050525] (img_pub) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable img_pub\x1b[0m\n'}
+[11.084216] (-) TimerEvent: {}
+[11.184752] (-) TimerEvent: {}
+[11.285563] (-) TimerEvent: {}
+[11.386663] (-) TimerEvent: {}
+[11.487627] (-) TimerEvent: {}
+[11.588518] (-) TimerEvent: {}
+[11.689387] (-) TimerEvent: {}
+[11.789861] (-) TimerEvent: {}
+[11.890572] (-) TimerEvent: {}
+[11.991333] (-) TimerEvent: {}
+[12.092057] (-) TimerEvent: {}
+[12.183158] (img_pub) StdoutLine: {'line': b'[100%] Built target img_pub\n'}
+[12.192314] (-) TimerEvent: {}
+[12.200251] (img_pub) CommandEnded: {'returncode': 0}
+[12.204371] (img_pub) JobProgress: {'identifier': 'img_pub', 'progress': 'install'}
+[12.219619] (img_pub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub'], 'cwd': '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('VSCODE_CWD', '/home/leoxia'), ('PYTHON_BASIC_REPL', '1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'en_US:en'), ('LC_TIME', 'zh_CN.UTF-8'), ('USER', 'leoxia'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('_CMAKE_TOOLS_LAUNCH_TERMINAL_PATH', '/usr/bin/zsh'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/leoxia'), ('OLDPWD', '/home/leoxia/Code/XJTU-RMV-Task04'), ('CHROME_DESKTOP', 'code.desktop'), ('LESS', '-R'), ('DESKTOP_SESSION', 'ubuntu'), ('TERM_PROGRAM_VERSION', '1.104.2'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ZSH', '/home/leoxia/.oh-my-zsh'), ('LSCOLORS', 'Gxfxcxdxbxegedabagacad'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-92b9da2b-1.10-main.sock'), ('GTK_MODULES', 'gail:atk-bridge'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'less'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1584'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1724'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6722'), ('COLORTERM', 'truecolor'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('LOGNAME', 'leoxia'), ('_', '/usr/bin/colcon'), ('JOURNAL_STREAM', '8:21029'), ('XDG_SESSION_CLASS', 'user'), ('ROS_VERSION', '2'), ('USER_ZDOTDIR', '/home/leoxia'), ('USERNAME', 'leoxia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/leoxia/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('PAPERSIZE', 'a4'), ('SESSION_MANAGER', 'local/leosmacpro-linux:@/tmp/.ICE-unix/1705,unix/leosmacpro-linux:/tmp/.ICE-unix/1705'), ('INVOCATION_ID', 'e8add8f0ffbc48b3bcf493d7bf36c5a6'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/leoxia/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-bc6851d370f5ed6e.txt'), ('PYTHONSTARTUP', '/home/leoxia/.config/Code/User/workspaceStorage/baf3443a4131fc0c83eeb89bb8f92a6f/ms-python.python/pythonrc.py'), ('VSCODE_INJECTION', '1'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XMODIFIERS', '@im=ibus'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.UTQ3D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c2adbfd459.sock'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('SHELL', '/usr/bin/zsh'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('ROS_MASTER_URI', 'http://localhost:11311'), ('ELECTRON_RUN_AS_NODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/leoxia/Code/XJTU-RMV-Task04/test/src/build/img_pub'), ('_CMAKE_TOOLS_LAUNCH_TERMINAL_TARGET_NAME', 'hik_camera'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('VSCODE_CODE_CACHE_PATH', '/home/leoxia/.config/Code/CachedData/e3a5acfb517a443235981655413d566533107e92'), ('ZDOTDIR', '/home/leoxia'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('ROS_HOSTNAME', 'localhost'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VSCODE_PID', '6722'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.231589] (img_pub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.233408] (img_pub) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[12.233563] (img_pub) StdoutLine: {'line': b'-- Symlinking: /home/leoxia/Code/XJTU-RMV-Task04/test/src/install/img_pub/lib/img_pub/img_pub\n'}
+[12.250251] (img_pub) StderrLine: {'line': b'\x1b[31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:100 (message):\n'}
+[12.250610] (img_pub) StderrLine: {'line': b"  ament_cmake_symlink_install_directory() can't find\n"}
+[12.250728] (img_pub) StderrLine: {'line': b"  '/home/leoxia/Code/XJTU-RMV-Task04/test/src/img_pub/launch/'\n"}
+[12.250829] (img_pub) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[12.250924] (img_pub) StderrLine: {'line': b'  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:320 (ament_cmake_symlink_install_directory)\n'}
+[12.251020] (img_pub) StderrLine: {'line': b'  cmake_install.cmake:46 (include)\n'}
+[12.251112] (img_pub) StderrLine: {'line': b'\n'}
+[12.251269] (img_pub) StderrLine: {'line': b'\x1b[0m\n'}
+[12.253276] (img_pub) CommandEnded: {'returncode': 1}
+[12.269321] (img_pub) JobEnded: {'identifier': 'img_pub', 'rc': 1}
+[12.280065] (-) EventReactorShutdown: {}
