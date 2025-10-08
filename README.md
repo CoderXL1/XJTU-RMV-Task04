@@ -1,13 +1,13 @@
 # XJTU-RMV-Task04
 **视觉组第四次作业**
---------
+----
 # HikRobot ROS2 Camera Driver
 
 >使用 ROS2 package 对 MVS 进行封装
 >暴露相机参数接口，并支持实时回传多种格式图像
 
+<br>
 
-------
 ## 🛠️ 特性
 - ✅ 可通过 USB 3.0 连接至 Hikvision MVS 工业相机
 - ✅ 图像数据实时发布在 `camera/image_raw` topic 上，类型为 `sensor_msgs/msg/Image`
@@ -21,7 +21,7 @@
 - ✅ 支持 rviz2 实时监测
 - ✅ 支持 `ros2 launch` 直接运行
 - ✅ 支持 `rosdep` 和 `colcon` 轻松编译安装
------
+----
 ## 📁 项目结构
 ```
 XJTU-RMV-Task04/ 
@@ -43,13 +43,13 @@ XJTU-RMV-Task04/
       └── hik_camera_driver.cpp 
       └── hik_camera_node.cpp 
 ```
--------
+----
 ## 🧩 编译安装
 ### 1. 安装 Hikvision MVS SDK
-前往官网下载 \[[中文](https://www.hikrobotics.com/cn/machinevision/service/download/?module=0)|[En](https://www.hikrobotics.com/en/machinevision/service/download/?module=0)\] Machine Vision Software MVS 4.6.0（Linux）版本，解压，使用 `dpkg -i 'xxx.deb'` 安装。
+前往官网下载 \[[中文](https://www.hikrobotics.com/cn/machinevision/service/download/?module=0)|[En](https://www.hikrobotics.com/en/machinevision/service/download/?module=0)\] Machine Vision Software MVS 4.6.0（Linux）版本，解压，使用 `sudo dpkg -i 'xxx.deb'` 安装。
 
 ### 2. 使用 `rosdep` 安装其他依赖
-克隆本仓库，导航到目录 `XJTU-RMV-Task04/src/hik_camera`，之后使用 `rosdep install --from-paths src --ignore-src -y 安装。
+克隆本仓库，导航到目录 `XJTU-RMV-Task04/src/hik_camera`，之后使用 `rosdep install --from-paths src --ignore-src -y` 安装。
 
 ### 3. 编译
 导航到目录 `XJTU-RMV-Task04/src`，运行 `colcon build --symlink-install`。
@@ -63,7 +63,7 @@ XJTU-RMV-Task04/
 ### 6. 实时修改参数
 在另一个终端，运行 `source install/setup.zsh` 或者 `source install/setup.bash`，之后运行 `ros2 param set /hik_camera_node [parameter_name] [value]` 进行修改。
 
----------
+----
 ## ⛰️ 开发过程中的主要难题
 
 | 问题                                                | 解决方案                                                                           |
