@@ -1,0 +1,55 @@
+[0.028s] Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera
+[0.132s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.434s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.486s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.606s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.615s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.640s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.684s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.744s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.900s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.909s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.159s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.330s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.475s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.596s] Error parsing '/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/package.xml':
+[1.703s] Traceback (most recent call last):
+[1.704s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[1.705s]     root = dom.parseString(data)
+[1.706s]   File "/usr/lib/python3.10/xml/dom/minidom.py", line 2000, in parseString
+[1.707s]     return expatbuilder.parseString(string)
+[1.707s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 925, in parseString
+[1.708s]     return builder.parseString(string)
+[1.708s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 223, in parseString
+[1.708s]     parser.Parse(string, True)
+[1.709s] xml.parsers.expat.ExpatError: junk after document element: line 24, column 0
+[1.709s] 
+[1.709s] During handling of the above exception, another exception occurred:
+[1.709s] 
+[1.709s] Traceback (most recent call last):
+[1.709s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[1.709s]     main()
+[1.709s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[1.709s]     raise e
+[1.710s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[1.710s]     package = parse_package_string(
+[1.710s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[1.711s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[1.711s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/package.xml':
+[1.711s] The manifest contains invalid XML:
+[1.712s] junk after document element: line 24, column 0
+[1.742s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[1.743s]   execute_process(/usr/bin/python3
+[1.743s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[1.744s]   /home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera/package.xml
+[1.744s]   /home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera/ament_cmake_core/package.cmake)
+[1.745s]   returned error code 1
+[1.745s] Call Stack (most recent call first):
+[1.745s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[1.745s]   /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[1.745s]   CMakeLists.txt:61 (ament_lint_auto_find_test_dependencies)
+[1.746s] 
+[1.746s] [0m
+[1.747s] -- Configuring incomplete, errors occurred!
+[1.747s] See also "/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera/CMakeFiles/CMakeOutput.log".
+[1.766s] Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '1': /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera

@@ -1,0 +1,2 @@
+Invoking command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera': /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera
+Invoked command in '/home/leoxia/Code/XJTU-RMV-Task04/src/build/hik_camera' returned '1': /usr/bin/cmake /home/leoxia/Code/XJTU-RMV-Task04/src/hik_camera -DCMAKE_INSTALL_PREFIX=/home/leoxia/Code/XJTU-RMV-Task04/src/install/hik_camera

@@ -143,9 +143,9 @@ public:
 
     auto msg = cv_bridge::CvImage(header, encoding, image).toImageMsg();
     //Key Debugging information
-    RCLCPP_INFO(self->get_logger(),
-    "Publishing image: %dx%d, step=%d, data=%zu",
-    msg->width, msg->height, msg->step, msg->data.size());
+    // RCLCPP_INFO(self->get_logger(),
+    // "Publishing image: %dx%d, step=%d, data=%zu",
+    // msg->width, msg->height, msg->step, msg->data.size());
     self->img_pub_->publish(*msg);
   }
 
@@ -227,7 +227,7 @@ private:
     auto msg = std_msgs::msg::Float32();
     msg.data = fps;
     fps_pub_->publish(msg);
-    RCLCPP_INFO(this->get_logger(), "Published FPS: %f", fps);
+    // RCLCPP_INFO(this->get_logger(), "Published FPS: %f", fps);
   }
 
   std::shared_ptr<HikCameraDriver> driver_;
