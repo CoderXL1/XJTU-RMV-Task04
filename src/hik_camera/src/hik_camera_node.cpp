@@ -84,19 +84,11 @@ public:
   {
       rcl_interfaces::msg::SetParametersResult result;
       result.successful = true;
-      driver_->stopGrabbing();  // 停止抓取以便安全修改参数
-      for (const auto &param : params) {
-          if (param.get_name() == "gain") {
-              driver_->setGain(param.as_double());
-          } else if (param.get_name() == "exposure_time") {
-              driver_->setExposure(param.as_double());
-          } else if (param.get_name() == "fps") {
-              driver_->setFPS(param.as_double());
-          } else if (param.get_name() == "pixel_format") {
-              driver_->setPixelFormat(param.as_string());
-          }
-      }
-      driver_->startGrabbing();  // 恢复抓取
+      // driver_->stopGrabbing();  // 停止抓取以便安全修改参数
+      driver_->closeCamera();  // 关闭相机以便安全修改参数
+      // after 0.1 sec reconnect camera.
+      std::this_thread::sleep_for(std::chrono::milliseconds(100));
+      driver_->openCamera();
       return result;
   }
   static void __stdcall ImageCallback(unsigned char* pData, MV_FRAME_OUT_INFO_EX* pFrameInfo, void* pUser)

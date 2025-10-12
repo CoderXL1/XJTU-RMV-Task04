@@ -16,7 +16,7 @@ set(_hik_camera_CONFIG_INCLUDED TRUE)
 
 # output package information
 if(NOT hik_camera_FIND_QUIETLY)
-  message(STATUS "Found hik_camera: 0.0.0 (${hik_camera_DIR})")
+  message(STATUS "Found hik_camera: 0.1.0 (${hik_camera_DIR})")
 endif()
 
 # warn when using a deprecated package
